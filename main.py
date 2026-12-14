@@ -1,6 +1,6 @@
 import os
 
-LINE = "Miso soup: add the miso after the heat is off, and it tastes like my grandmother is still supervising from the doorway."
+LINE = "Grandma's miso soup: kill the heat, then stir in the miso and one drop of sesame oil - never boil it, or home walks out of the bowl."
 
 
 def main() -> None:
